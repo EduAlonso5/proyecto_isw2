@@ -13,7 +13,7 @@ public class DescuentosServlet extends HttpServlet {
     
  // CONFIGURACIÓN PARA MYSQL REMOTO
 private static final String JDBC_DRIVER = "com.mysql.cj.jdbc.Driver";
-private static final String DB_URL = "jdbc:mysql://192.168.0.18:3306/proyectouno?useSSL=false&serverTimezone=UTC&characterEncoding=UTF-8";
+private static final String DB_URL = "jdbc:mysql://localhost:3306/proyectouno?useSSL=false&serverTimezone=UTC&characterEncoding=UTF-8";
 private static final String USER = "root";
 private static final String PASS = "admin123";
 

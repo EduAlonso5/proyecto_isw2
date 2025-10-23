@@ -356,7 +356,7 @@
                             try {
                                 Class.forName("com.mysql.cj.jdbc.Driver");
                                  conn = DriverManager.getConnection(
-                                     "jdbc:mysql://192.168.0.18:3306/proyectouno?useSSL=false&serverTimezone=UTC",
+                                     "jdbc:mysql://localhost:3306/proyectouno?useSSL=false&serverTimezone=UTC",
                                      "root", "admin123");
                         
                                 // Obtener fecha actual y fecha límite (7 días después)

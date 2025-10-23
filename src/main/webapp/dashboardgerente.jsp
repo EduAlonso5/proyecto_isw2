@@ -118,7 +118,7 @@
         <%! 
             private Connection getConnection() throws SQLException, ClassNotFoundException {
                 String driver = "com.mysql.cj.jdbc.Driver";
-                String url = "jdbc:mysql://192.168.0.18:3306/proyectouno?useSSL=false&serverTimezone=UTC";
+                String url = "jdbc:mysql://localhost:3306/proyectouno?useSSL=false&serverTimezone=UTC";
                 String user = "root";
                 String pass = "admin123";
 

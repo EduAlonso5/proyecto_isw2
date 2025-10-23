@@ -38,7 +38,7 @@ protected void doGet(HttpServletRequest request, HttpServletResponse response)
         Class.forName("com.mysql.cj.jdbc.Driver");
         
         // 2. Establecer conexión MySQL (CORREGIDO)
-        String connectionUrl = "jdbc:mysql://192.168.0.18:3306/proyectouno?user=root&password=admin123&useSSL=false&serverTimezone=UTC&characterEncoding=UTF-8";
+        String connectionUrl = "jdbc:mysql://loclahost:3306/proyectouno?user=root&password=admin123&useSSL=false&serverTimezone=UTC&characterEncoding=UTF-8";
         
         conn = DriverManager.getConnection(connectionUrl);
         
