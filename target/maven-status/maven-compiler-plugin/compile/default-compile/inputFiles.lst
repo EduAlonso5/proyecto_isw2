@@ -1,0 +1,9 @@
+/opt/tomcat/webapps/IS2/src/main/java/com/mycompany/is2/servlets/gerenteServlet.java
+/opt/tomcat/webapps/IS2/src/main/java/com/mycompany/is2/servlets/ProductosServlet.java
+/opt/tomcat/webapps/IS2/src/main/java/com/mycompany/is2/servlets/DescuentosServlet.java
+/opt/tomcat/webapps/IS2/src/main/java/com/mycompany/is2/servlets/InicioServlet.java
+/opt/tomcat/webapps/IS2/src/main/java/com/mycompany/is2/servlets/RegistroServlet.java
+/opt/tomcat/webapps/IS2/src/main/java/com/mycompany/is2/JakartaRestConfiguration.java
+/opt/tomcat/webapps/IS2/src/main/java/com/mycompany/is2/servlets/UsuariosServlet.java
+/opt/tomcat/webapps/IS2/src/main/java/com/mycompany/is2/resources/JakartaEE10Resource.java
+/opt/tomcat/webapps/IS2/src/main/java/com/mycompany/is2/servlets/ObtenerProductosServlet.java

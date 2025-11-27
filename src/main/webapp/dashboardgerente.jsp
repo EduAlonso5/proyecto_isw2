@@ -118,9 +118,9 @@
         <%! 
             private Connection getConnection() throws SQLException, ClassNotFoundException {
                 String driver = "com.mysql.cj.jdbc.Driver";
-                String url = "jdbc:mysql://localhost:3306/proyectouno?useSSL=false&serverTimezone=UTC";
-                String user = "root";
-                String pass = "admin123";
+                String url = "jdbc:mysql://database-1.cyb6qqcomo5k.us-east-1.rds.amazonaws.com:3306/proyectouno?useSSL=falsejdbc:mysql://localhost:3306/proyectounoserverTimezone=UTCjdbc:mysql://localhost:3306/proyectounocharacterEncoding=UTF-8?useSSL=false&serverTimezone=UTC";
+                String user = "admin";
+                String pass = "admin123_";
 
                 Class.forName(driver);
                 return DriverManager.getConnection(url, user, pass);

@@ -1,0 +1,9 @@
+com/mycompany/is2/servlets/RegistroServlet.class
+com/mycompany/is2/servlets/ObtenerProductosServlet.class
+com/mycompany/is2/servlets/InicioServlet.class
+com/mycompany/is2/servlets/UsuariosServlet.class
+com/mycompany/is2/servlets/ProductosServlet.class
+com/mycompany/is2/servlets/DescuentosServlet.class
+com/mycompany/is2/JakartaRestConfiguration.class
+com/mycompany/is2/servlets/gerenteServlet.class
+com/mycompany/is2/resources/JakartaEE10Resource.class

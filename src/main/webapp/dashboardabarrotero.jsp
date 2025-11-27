@@ -356,8 +356,8 @@
                             try {
                                 Class.forName("com.mysql.cj.jdbc.Driver");
                                  conn = DriverManager.getConnection(
-                                     "jdbc:mysql://localhost:3306/proyectouno?useSSL=false&serverTimezone=UTC",
-                                     "root", "admin123");
+                                     "jdbc:mysql://database-1.cyb6qqcomo5k.us-east-1.rds.amazonaws.com:3306/proyectouno?useSSL=falsejdbc:mysql://localhost:3306/proyectounoserverTimezone=UTCjdbc:mysql://localhost:3306/proyectounocharacterEncoding=UTF-8?useSSL=false&serverTimezone=UTC",
+                                     "admin", "admin123_");
                         
                                 // Obtener fecha actual y fecha límite (7 días después)
                                 java.util.Date today = new java.util.Date();
